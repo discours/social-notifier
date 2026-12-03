@@ -228,7 +228,13 @@
         "9618",
         "9608"
       ],
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1,
+      "failingSince": 1796320827199,
+      "lastError": {
+        "kind": "network",
+        "message": "запрос не прошёл: TypeError (ETIMEDOUT)",
+        "at": 1796320827199
+      }
     },
     "iskra": {
       "bootstrapped": true,
