@@ -55,13 +55,7 @@
         "24059",
         "24034"
       ],
-      "consecutiveFailures": 1,
-      "failingSince": 1796374731635,
-      "lastError": {
-        "kind": "network",
-        "message": "запрос не прошёл: TypeError (UND_ERR_CONNECT_TIMEOUT)",
-        "at": 1796374731635
-      }
+      "consecutiveFailures": 0
     },
     "instagram": {
       "bootstrapped": true,
