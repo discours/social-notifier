@@ -282,16 +282,7 @@
       "consecutiveFailures": 0
     }
   },
-  "pending": [
-    {
-      "sourceId": "iskra",
-      "id": "511",
-      "url": "https://t.me/mediaiskra/511",
-      "publishedAt": 1797021581000,
-      "text": "",
-      "detectedAt": 1797021579196
-    }
-  ],
+  "pending": [],
   "keepaliveAt": 1796251903740,
   "telegram": {
     "consecutiveFailures": 0
