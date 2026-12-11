@@ -262,6 +262,7 @@
       "bootstrapped": true,
       "watchingSince": 1794262810582,
       "seen": [
+        "511",
         "510",
         "509",
         "498",
@@ -281,7 +282,16 @@
       "consecutiveFailures": 0
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sourceId": "iskra",
+      "id": "511",
+      "url": "https://t.me/mediaiskra/511",
+      "publishedAt": 1797021581000,
+      "text": "",
+      "detectedAt": 1797021579196
+    }
+  ],
   "keepaliveAt": 1796251903740,
   "telegram": {
     "consecutiveFailures": 0
