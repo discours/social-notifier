@@ -275,13 +275,7 @@
         "9618",
         "9608"
       ],
-      "consecutiveFailures": 1,
-      "failingSince": 1797852088736,
-      "lastError": {
-        "kind": "network",
-        "message": "запрос не прошёл: таймаут",
-        "at": 1797852088736
-      }
+      "consecutiveFailures": 0
     },
     "iskra": {
       "bootstrapped": true,
@@ -305,13 +299,7 @@
         "475",
         "465"
       ],
-      "consecutiveFailures": 1,
-      "failingSince": 1797852088736,
-      "lastError": {
-        "kind": "network",
-        "message": "запрос не прошёл: таймаут",
-        "at": 1797852088736
-      }
+      "consecutiveFailures": 0
     }
   },
   "pending": [],
