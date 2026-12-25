@@ -109,7 +109,13 @@
         "18113615215818589",
         "18048822830814538"
       ],
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1,
+      "failingSince": 1798183386191,
+      "lastError": {
+        "kind": "network",
+        "message": "запрос не прошёл: TypeError (ETIMEDOUT)",
+        "at": 1798183386191
+      }
     },
     "facebook": {
       "bootstrapped": true,
