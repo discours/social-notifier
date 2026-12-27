@@ -191,6 +191,7 @@
       "bootstrapped": true,
       "watchingSince": 1794134932590,
       "seen": [
+        "sqFZASgE5v4",
         "PGo7FcVb5Bg",
         "gwQf65Ke1MY",
         "VNSMs9bitsE",
@@ -312,7 +313,16 @@
       "consecutiveFailures": 0
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sourceId": "youtube",
+      "id": "sqFZASgE5v4",
+      "url": "https://www.youtube.com/watch?v=sqFZASgE5v4",
+      "publishedAt": 1798385679000,
+      "text": "Пешуннумер. Святочный рассказ о вынужденной эмиграции",
+      "detectedAt": 1798385923151
+    }
+  ],
   "keepaliveAt": 1796251903740,
   "telegram": {
     "consecutiveFailures": 0
